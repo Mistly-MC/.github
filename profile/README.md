@@ -40,6 +40,23 @@ Every version, every mod loader, your Modrinth and CurseForge mods, skins and co
 </table>
 </div>
 
+## Service status
+
+[![Status](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fbadges/status.json&style=flat-square)](https://mistly-mc.github.io/Mistly-Status)
+
+| Service | | Status | Uptime (30 days) |
+|---|---|---|---|
+| **Website** | [mistly.cc](https://mistly.cc/) | [![Website](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fbadges/website.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/website) | [![30-day uptime](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fapi/website/uptime-month.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/website) |
+| **Mist ID** | [id.mistly.cc](https://id.mistly.cc/), the Mistly account | [![Mist ID](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fbadges/mist-id.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/mist-id) | [![30-day uptime](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fapi/mist-id/uptime-month.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/mist-id) |
+| **Launcher updates** | New versions offered in the launcher | [![Launcher updates](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fbadges/launcher-updates.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/launcher-updates) | [![30-day uptime](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fapi/launcher-updates/uptime-month.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/launcher-updates) |
+| **Mistly network** | Friends, presence and cosmetics | [![Mistly network](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fbadges/mistly-network.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/mistly-network) | [![30-day uptime](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fapi/mistly-network/uptime-month.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/mistly-network) |
+| **Docs** | [docs.mistly.cc](https://docs.mistly.cc/) | [![Docs](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fbadges/docs.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/docs) | [![30-day uptime](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fapi/docs/uptime-month.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/docs) |
+| **Shop** | [shop.mistly.cc](https://shop.mistly.cc/) | [![Shop](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fbadges/shop.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/shop) | [![30-day uptime](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fapi/shop/uptime-month.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/shop) |
+| **Bug tracker** | [mistly.cc/bugs](https://mistly.cc/bugs) | [![Bug tracker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fbadges/bug-tracker.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/bug-tracker) | [![30-day uptime](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fapi/bug-tracker/uptime-month.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/bug-tracker) |
+| **Mistly SMP** | The `play.mistly.cc` Minecraft server | [![Mistly SMP](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fbadges/mistly-smp.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/mistly-smp) | [![30-day uptime](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMistly-MC%2FMistly-Status%2Fmain%2Fapi/mistly-smp/uptime-month.json&label=&style=flat-square)](https://mistly-mc.github.io/Mistly-Status/history/mistly-smp) |
+
+Checked every few minutes from GitHub: [status page](https://mistly-mc.github.io/Mistly-Status) · [incidents](https://github.com/Mistly-MC/Mistly-Status/issues?q=label%3Astatus)
+
 ## Repositories
 
 | | |
@@ -47,6 +64,9 @@ Every version, every mod loader, your Modrinth and CurseForge mods, skins and co
 | [**Mistly-Launcher**](https://github.com/Mistly-MC/Mistly-Launcher) | The launcher for Windows and Linux, written in Rust with a [Slint](https://slint.dev) interface |
 | [**Mistly-Client**](https://github.com/Mistly-MC/Mistly-Client) | Mistly Client, the optional in-game Fabric mod: HUD, zoom, wardrobe and cosmetics |
 | [**Mistly-Web**](https://github.com/Mistly-MC/Mistly-Web) | The [mistly.cc](https://mistly.cc/) website, its docs and its shop |
+| [**Mistly-ID**](https://github.com/Mistly-MC/Mistly-ID) | Mist ID, the Mistly account: sign in with Google or Discord |
+| [**Mistly-Installer**](https://github.com/Mistly-MC/Mistly-Installer) | The installer of the launcher for Windows and Linux |
+| [**Mistly-Status**](https://github.com/Mistly-MC/Mistly-Status) | The uptime monitor and status page of the services |
 
 The launcher and Mistly Client are released under the [Misty License](https://mistly.cc/license): free to use, modify, share and contribute to, but they may not be sold.
 
